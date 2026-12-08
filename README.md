@@ -39,8 +39,6 @@
 
 [**Explore Project →**](https://github.com/eugineee123/virtual-airport-network)
 
-<sub>🔒 Private Repository</sub>
-
 <br>
 
 ## 🛠️ Technical Skills
