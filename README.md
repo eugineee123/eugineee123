@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1> Hi, there 👋 </h1>
+<h1> Hi there 👋 </h1>
 
 <p>Welcome to my GitHub.</p>
 
