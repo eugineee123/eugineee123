@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=f5f5f7&height=160&section=header&text=Network%20%26%20Infrastructure&fontSize=36&fontColor=1d1d1f&fontAlignY=42&desc=Design%20%C2%B7%20Build%20%C2%B7%20Troubleshoot&descSize=15&descAlignY=65" width="100%" alt="Network and Infrastructure">
+<br>
+
+<h1>Network & Infrastructure</h1>
+
+<p><b>Design · Build · Troubleshoot</b></p>
 
 <br>
 
@@ -31,4 +35,57 @@
 | Access Control | Extended ACL |
 | Infrastructure Security | L2 Security |
 | Network Monitoring | SNMP · Syslog · NTP |
-| Validation |
+| Validation | 11개 시나리오 기반 기능 검증 |
+
+[**Explore Project →**](https://github.com/eugineee123/virtual-airport-network)
+
+<sub>🔒 Private Repository</sub>
+
+<br>
+
+## 🛠️ Technical Skills
+
+**Network & Routing**
+
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-424245?style=flat-square)
+![OSPF](https://img.shields.io/badge/OSPF-424245?style=flat-square)
+![HSRP](https://img.shields.io/badge/HSRP-424245?style=flat-square)
+![VLAN](https://img.shields.io/badge/VLAN-424245?style=flat-square)
+![802.1Q](https://img.shields.io/badge/802.1Q-424245?style=flat-square)
+![NAT/PAT](https://img.shields.io/badge/NAT%2FPAT-424245?style=flat-square)
+
+**Network Security**
+
+![ACL](https://img.shields.io/badge/ACL-424245?style=flat-square)
+![Port Security](https://img.shields.io/badge/Port%20Security-424245?style=flat-square)
+![BPDU Guard](https://img.shields.io/badge/BPDU%20Guard-424245?style=flat-square)
+![Root Guard](https://img.shields.io/badge/Root%20Guard-424245?style=flat-square)
+![DHCP Snooping](https://img.shields.io/badge/DHCP%20Snooping-424245?style=flat-square)
+
+**Network Services & Management**
+
+![DHCP](https://img.shields.io/badge/DHCP-424245?style=flat-square)
+![DNS](https://img.shields.io/badge/DNS-424245?style=flat-square)
+![SSH](https://img.shields.io/badge/SSH-424245?style=flat-square)
+![SNMP](https://img.shields.io/badge/SNMP-424245?style=flat-square)
+![Syslog](https://img.shields.io/badge/Syslog-424245?style=flat-square)
+![NTP](https://img.shields.io/badge/NTP-424245?style=flat-square)
+![HTTP](https://img.shields.io/badge/HTTP-424245?style=flat-square)
+![FTP](https://img.shields.io/badge/FTP-424245?style=flat-square)
+![SMTP/POP3](https://img.shields.io/badge/SMTP%2FPOP3-424245?style=flat-square)
+
+**Tools & Environment**
+
+![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-1d1d1f?style=flat-square&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1d1d1f?style=flat-square&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-1d1d1f?style=flat-square&logo=linux&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1d1d1f?style=flat-square&logo=github&logoColor=white)
+
+<br>
+
+## 🧭 Areas of Interest
+
+Network Engineering · Network Infrastructure<br>
+Network Security · Operations & Monitoring · Automation
+
+<br>
