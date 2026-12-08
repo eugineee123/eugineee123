@@ -52,13 +52,9 @@
 
 ## 📂 Projects
 
-### ✈️ [Virtual Airport Network](https://github.com/eugineee123/virtual-airport-network)
+### ✈️ [Virtual Airport Network](https://github.com/eugineee123/)
 
 가상 공항 사내 네트워크 인프라 설계 및 구축
-
-`Network Design` · `High Availability` · `Access Control`
-
-<sub>🔒 Private Repository</sub>
 
 <br>
 
