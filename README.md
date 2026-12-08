@@ -1,10 +1,7 @@
 <p align="center">
   <img src="https://play.pokemonshowdown.com/sprites/gen5ani/blissey.gif" width="80" alt="Blissey">
 </p>
-
 <div align="center">
-
-<br>
 
 <h1>Network & Infrastructure</h1>
 
