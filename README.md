@@ -48,16 +48,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-<br>
-
-## 📂 Projects
-
-### ✈️ [Virtual Airport Network](https://github.com/eugineee123/)
-
-가상 공항 사내 네트워크 인프라 설계 및 구축
-
-<br>
-
 ## 🌱 Areas of Interest
 
 - Network Infrastructure
